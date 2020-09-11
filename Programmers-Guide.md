@@ -63,10 +63,43 @@ This contains the single screen for the launchscreen of the app.
 </td>
 </tr>
 <tr>
-<td>mapmarkericonview.xib*</td>
+<td>mapmarkericonview.xib</td>
 <td>
 Subview on the map displaying the information window when the a marker is pressed
 </td>
 </tr>
+
+<tr>
+<td rowspan=5>Controllers</td>
+<td>mapIconView*</td>
+<td>
+View for the info window that pops up when a marker is clicked on. Information is displayed using the floatData object
+</td>
+</tr>
+<tr>
+<td>MainViewController*</td>
+<td>
+This displays the main map view
+</td>
+</tr>
+<tr>
+<td>OptionsViewController*</td>
+<td>
+This displays the options screen. This screen allows you to show all the floats at once versus a specific float, as well as showing you where the
+</td>
+</tr>
+<tr>
+<td>SelectFloatTableViewController*</td>
+<td>
+This is a screen listing all the options for displaying floats. You can choose to display all floats or just a specific float
+</td>
+</tr>
+<tr>
+<td>SelectMarkerNumberViewController*</td>
+<td>
+This allows you to determine how many past observations are displayed for each float. Default options are current location, past 5 locations, past 10 locations and past 20 locations.
+</td>
+</tr>
+
 </tbody>
 </table>
