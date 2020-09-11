@@ -104,6 +104,8 @@ This allows you to determine how many past observations are displayed for each f
 </tbody>
 </table>
 
+In addition to these folders there are a number of individual files as shown in the table below:
+
 |File Name|Description|
 |:------|:---------|
 |AppDelegate*|This file is called at the initialization of the application. This is used for setting up of the map API for Google Maps as well as fetching the data for the instruments|
