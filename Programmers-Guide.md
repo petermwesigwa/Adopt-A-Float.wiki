@@ -21,7 +21,7 @@ Each observation is a row containing 10 columns from left to right. These column
 
 ## Screen Architecture
 
-![Screen image](https://drive.google.com/file/uc/12ei4W2F4QjwLmDx30KfJgd10hPB1c0oZ/view?usp=sharing)
+![Screen image](https://drive.google.com/file/d/12ei4W2F4QjwLmDx30KfJgd10hPB1c0oZ/view?usp=sharing)
 
 ## File Structure
 
