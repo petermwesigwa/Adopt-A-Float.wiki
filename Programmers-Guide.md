@@ -34,7 +34,7 @@ Each observation is a row containing 10 columns from left to right. These column
 </thead>
 <tbody>
 <tr>
-<td rowspan=3>Models</td>
+<td rowspan=3><code>Models</code></td>
 <td>DataUtility*</td>
 <td>This file handles the data from the MERMAID server. Fetches the data for each instrument and stores it as FloatData objects to be displayed on the map</td>
 </tr>
