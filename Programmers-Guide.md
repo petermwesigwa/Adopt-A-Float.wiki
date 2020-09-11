@@ -27,8 +27,8 @@ Each observation is a row containing 10 columns from left to right. These column
 <table>
 <thead>
 <tr>
-<th>File</th>
 <th>Folder</th>
+<th>File</th>
 <th>Description</th>
 </tr>
 </thead>
