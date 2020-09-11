@@ -21,4 +21,8 @@ Each observation is a row containing 10 columns from left to right. These column
 
 ## Screen Architecture
 ![Screen Layout Image](https://drive.google.com/file/d/12ei4W2F4QjwLmDx30KfJgd10hPB1c0oZ/view?usp=sharing)
+
 ## File Structure
+|Folder|File|Description|
+|:-----|:-----|:-------|
+|Models|DataUtility*|This file handles the data from the MERMAID server. Fetches the data for each instrument and stores it as FloatData objects to be displayed on the map|
