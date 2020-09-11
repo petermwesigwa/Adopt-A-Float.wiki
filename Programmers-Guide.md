@@ -34,9 +34,19 @@ Each observation is a row containing 10 columns from left to right. These column
 </thead>
 <tbody>
 <tr>
-<td>Models</td>
+<td rowspan=3>Models</td>
 <td>DataUtility*</td>
 <td>This file handles the data from the MERMAID server. Fetches the data for each instrument and stores it as FloatData objects to be displayed on the map</td>
+</tr>
+<td>FloatData*</td>
+<td>
+This is a class that represents each observation collected from a float, with references to the name of the instrument that reported the observation, the date the observation was recorded as well as other information collected. Each marker displayed on the map has a corresponding FloatData object.
+</td>
+<tr>
+<td>Instrument*</td>
+<td>
+Represents each mermaid instrument. Has a reference to the name as well multiple FloatData objects for each observation recorded by the instrument.
+</td>
 </tr>
 </tbody>
 </table>
