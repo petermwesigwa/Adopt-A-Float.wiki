@@ -48,5 +48,25 @@ This is a class that represents each observation collected from a float, with re
 Represents each mermaid instrument. Has a reference to the name as well multiple FloatData objects for each observation recorded by the instrument.
 </td>
 </tr>
+
+<tr>
+<td rowspan=3>Views</td>
+<td>Main.storyboard</td>
+<td>
+Contains the screens of the app such as the map and configuration screens.
+</td>
+</tr>
+<tr>
+<td>Launchscreen.storyboard</td>
+<td>
+This contains the single screen for the launchscreen of the app.
+</td>
+</tr>
+<tr>
+<td>mapmarkericonview.xib*</td>
+<td>
+Subview on the map displaying the information window when the a marker is pressed
+</td>
+</tr>
 </tbody>
 </table>
